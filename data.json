@@ -1,0 +1,70 @@
+{
+ "items": [
+  {
+   "id": "y08",
+   "name": "藍羽毛逗貓頭",
+   "brand": "@yulmugamu",
+   "date": "2026-11-26",
+   "spec": "8 號・藍色",
+   "qty": 1,
+   "price": 140,
+   "st": "reg",
+   "img": "images/y08.jpg"
+  },
+  {
+   "id": "y11",
+   "name": "白羽毛逗貓頭",
+   "brand": "@yulmugamu",
+   "date": "2026-11-26",
+   "spec": "11 號・白色",
+   "qty": 1,
+   "price": 160,
+   "st": "reg",
+   "img": "images/y11.jpg"
+  },
+  {
+   "id": "m01",
+   "name": "一體成型流蘇逗貓棒",
+   "brand": "@man__wol_store",
+   "date": "2026-11-26",
+   "spec": "1 號",
+   "qty": 1,
+   "price": 170,
+   "st": "reg",
+   "img": "images/m01.jpg"
+  },
+  {
+   "id": "s01",
+   "name": "旋光逗貓棒",
+   "brand": "",
+   "date": "2026-11-26",
+   "spec": "",
+   "qty": 1,
+   "price": 160,
+   "st": "reg",
+   "img": "images/s01.jpg"
+  },
+  {
+   "id": "o05",
+   "name": "沙丁魚逗貓頭",
+   "brand": "@ohee_house",
+   "date": "2026-11-26",
+   "spec": "5 號",
+   "qty": 1,
+   "price": 150,
+   "st": "wait",
+   "img": "images/o05.jpg"
+  },
+  {
+   "id": "j01",
+   "name": "鯛魚燒領巾",
+   "brand": "@jiucafe.official",
+   "date": "2026-11-27",
+   "spec": "XS（16–19）・紅色",
+   "qty": 1,
+   "price": 300,
+   "st": "wait",
+   "img": "images/j01.jpg"
+  }
+ ]
+}

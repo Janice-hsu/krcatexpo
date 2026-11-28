@@ -1,12 +1,13 @@
 # krcatexpo · 失速購物車
 
-韓國寵物展連線喊單清單的主畫面入口。
+韓國寵物展連線的喊單清單。
 
-- 網址：https://janice-hsu.github.io/krcatexpo/
-- 打開後會自動轉到 claude.ai 上的清單，在那裡新增商品、更新狀態，手機和電腦會同步。
-- 加到 iPhone 主畫面：用 Safari 打開網址 → 分享 → 加入主畫面，會顯示貓咪圖示。
+- 網址：https://janice-hsu.github.io/krcatexpo/ ，有網址就能直接查看，不用登入。
+- 編輯：按頁面最下方的「編輯模式」，貼上只能寫入這個 repo 的 GitHub 金鑰，就能新增商品、上傳圖片、切換狀態標籤。資料會存回這個 repo，其他裝置約 1 分鐘後看到更新。
 
 ## 檔案
 
-- `index.html`：入口頁，自動轉到 claude.ai 清單
-- `icons/`：主畫面圖示（`apple-touch-icon.png` 180×180、`icon-1024.png` 1024×1024、`icon-A-1024.png` 備用款）
+- `index.html`：清單頁面
+- `data.json`：清單資料
+- `images/`：商品圖
+- `icons/`：主畫面圖示

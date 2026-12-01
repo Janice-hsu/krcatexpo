@@ -65,6 +65,39 @@
    "price": 300,
    "st": "wait",
    "img": "images/j01.jpg"
+  },
+  {
+   "id": "c02",
+   "name": "冰藍亮片球逗貓頭",
+   "brand": "@chururustore",
+   "date": "2026-12-01",
+   "spec": "2 號",
+   "qty": 1,
+   "price": 130,
+   "st": "wait",
+   "img": "images/c02.jpg"
+  },
+  {
+   "id": "c04",
+   "name": "粉色亮片羽毛逗貓頭",
+   "brand": "@chururustore",
+   "date": "2026-12-01",
+   "spec": "4 號",
+   "qty": 1,
+   "price": 130,
+   "st": "wait",
+   "img": "images/c04.jpg"
+  },
+  {
+   "id": "c21",
+   "name": "橘色蝦子逗貓頭",
+   "brand": "@chururustore",
+   "date": "2026-12-01",
+   "spec": "21 號",
+   "qty": 1,
+   "price": 180,
+   "st": "wait",
+   "img": "images/c21.jpg"
   }
  ]
 }

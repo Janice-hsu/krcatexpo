@@ -98,6 +98,17 @@
    "price": 180,
    "st": "wait",
    "img": "images/c21.jpg"
+  },
+  {
+   "id": "n01",
+   "name": "迷你貓咪磁鐵",
+   "brand": "@studio_nunu_",
+   "date": "2026-11-30",
+   "spec": "灰白貓、奶茶色貓（兩個 $330）",
+   "qty": 2,
+   "price": 165,
+   "st": "wait",
+   "img": "images/n01.jpg"
   }
  ]
 }

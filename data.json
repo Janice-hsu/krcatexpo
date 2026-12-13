@@ -120,6 +120,17 @@
    "price": 140,
    "st": "ord",
    "img": "images/mxlgp2bk.jpg"
+  },
+  {
+   "id": "imxlh4a3m",
+   "name": "鋼絲逗貓頭",
+   "brand": "@abibigomulsang",
+   "date": "2026-12-04",
+   "spec": "",
+   "qty": 1,
+   "price": 290,
+   "st": "ord",
+   "img": "images/mxlh45lp.jpg"
   }
  ]
 }
